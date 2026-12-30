@@ -1,0 +1,27 @@
+# 调试区：随时可删，不进版本库
+scratch/
+# 构建产物
+out/
+dist/
+build/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+# 备份文件（用 git 管版本，别用 .bak）
+*.bak
+*.bak-*
+*.bak_*
+*.backup
+*_备份*
+*.pre-*
+# 日志
+*.log
+# 调试输出
+_probe_*
+_sniff*
+_dump*
+*.lua.txt
+# 系统
+Thumbs.db
+desktop.ini
